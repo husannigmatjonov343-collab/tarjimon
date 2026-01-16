@@ -11,14 +11,15 @@ from gtts import gTTS
 from inline import lang_btn
 from tarjimon import tarjimon
 
+
 logging.basicConfig(level=logging.INFO)
 
+
+BOT_TOKEN = "8430335182:AAFpE6xzIWQmCmMxjKr8yK2W2xpcgD5SMfU"
 PROXY_URL = "http://proxy.server:3128"
 session = AiohttpSession(proxy=PROXY_URL)
-TOKEN = "8531087320:AAGgVHr6JwesnxdJMHRH89kaxa_EzjRuetE"
 
-bot = Bot(token=TOKEN, default=DefaultBotProperties(parse_mode="HTML"), session=session)
-
+bot = Bot(token=BOT_TOKEN, session=session)
 
 dp = Dispatcher()
 
